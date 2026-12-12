@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "b0f64dda5606ca8e0e914bd188b461bb0038eb81a6ba1916b064429426ffa7df",
+  "bench": "phylo",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.177.3",
+    "context": "none",
+    "development_id": "20261211T190606115623_phylo_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "cc1cc3b8307dcf77f3ff20cd5cac6b9f2532d9476a67a19ab12d83b7bde4366f",
+    "mode": "agent",
+    "model": "gpt-6.3-astra",
+    "prompt_sha256": "79ef5e1955eb59686180ee29ce00702d7f6c0479198c754c68bd23eb1db28aa8",
+    "reasoning_effort": "xhigh"
+  },
+  "schema_version": 1,
+  "software": "TernWeave"
+}
